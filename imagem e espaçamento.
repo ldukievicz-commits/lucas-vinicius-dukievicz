@@ -1,0 +1,53 @@
+# 🌐 Imagens e Espaçamentos: Página Web - Do Zero à Primeira Interação
+
+Bem-vindo ao repositório do projeto **Imagens e Espaçamentos**! Este é um projeto prático desenvolvido para dominar os conceitos fundamentais de estruturação visual, manipulação de imagens e controle de fluxos de espaçamento no desenvolvimento web front-end.
+
+---
+
+## 🚀 Objetivo do Projeto
+
+O objetivo principal é construir uma página web responsiva a partir do absoluto zero, focando na harmonia visual entre o conteúdo textual e os elementos gráficos. O projeto serve como um guia prático para entender como o navegador renderiza caixas (`Box Model`) e como interagir com o usuário na primeira camada da aplicação.
+
+---
+
+## 🧠 Conceitos Praticados
+
+Neste projeto, foram aplicados e consolidados os seguintes conceitos de HTML5 e CSS3:
+
+* **Estrutura Semântica:** Uso correto de tags como `<header>`, `<main>`, `<section>`, e `<footer>`.
+* **Manipulação de Imagens:** * Ajuste de resoluções e proporções (`object-fit: cover`).
+    * Acessibilidade com o uso correto do atributo `alt`.
+* **O Box Model (O Coração do Espaçamento):**
+    * `Margin`: Controle do espaço externo entre os elementos.
+    * `Padding`: Controle do espaço interno entre o conteúdo e a borda.
+    * `Border`: Estilização de limites visuais.
+* **Primeira Interação:** Introdução a comportamentos dinâmicos simples utilizando estados do CSS (como `:hover`) e/ou interações básicas com JavaScript (como um botão de ação).
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* **HTML5** - Estruturação do conteúdo.
+* **CSS3** - Estilização, design responsivo e espaçamentos.
+* **Git & GitHub** - Controle de versão e hospedagem do código.
+
+---
+
+## 📈 Progresso do Desenvolvimento
+
+Abaixo está o cronograma de evolução do projeto:
+
+- [x] **Fase 1:** Planejamento do layout e estrutura HTML inicial.
+- [x] **Fase 2:** Importação e otimização das imagens no projeto.
+- [x] **Fase 3:** Aplicação do CSS (Reset de margens e definição do Box Model).
+- [ ] **Fase 4:** Ajustes finos de espaçamento (`padding` e `margin`) e alinhamento.
+- [ ] **Fase 5:** Implementação da primeira interação com o usuário (efeitos de clique/hover).
+- [ ] **Fase 6:** Publicação do projeto através do *GitHub Pages*.
+
+---
+
+## 💻 Como Executar o Projeto Localmente
+
+1. Clone este repositório para a sua máquina local:
+   ```bash
+   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
